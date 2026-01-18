@@ -1,0 +1,27 @@
+{
+    "name": "digital-human/saas",
+    "description": "数字人 SaaS 系统 - 基于 PHP 的实时数字人交互平台",
+    "type": "project",
+    "license": "MIT",
+    "minimum-stability": "stable",
+    "require": {
+        "php": ">=8.0",
+        "workerman/workerman": "^4.1",
+        "ext-mysqli": "*",
+        "ext-curl": "*",
+        "ext-json": "*",
+        "ext-mbstring": "*",
+        "ext-openssl": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    },
+    "scripts": {
+        "start": "php server.php start",
+        "start-daemon": "php server.php start -d",
+        "stop": "php server.php stop",
+        "restart": "php server.php restart"
+    }
+}

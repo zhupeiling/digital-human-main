@@ -1,0 +1,16 @@
+/vendor/
+/storage/audio/*
+!/storage/audio/.gitkeep
+/storage/cache/*
+!/storage/cache/.gitkeep
+/storage/logs/*
+!/storage/logs/.gitkeep
+/config.php
+/installed.lock
+/node_modules/
+/vue-app/node_modules/
+/vue-app/dist/
+/public/dist/
+.env.local
+.DS_Store
+*.log
